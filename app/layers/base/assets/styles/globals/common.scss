@@ -1,0 +1,17 @@
+// settings.scss
+$screens: (
+    sm: 360px,
+    md: 768px,
+    lg: 1024px,
+    xl: 1440px
+);
+
+@use 'sass-mq/_mq' as * with (
+  $breakpoints: $screens
+);
+
+@mixin media($from: false, $until: false, $and: false, $media-type: 'all') {
+    @include mq($from, $until, $and, $media-type) {
+        @content;
+    }
+}

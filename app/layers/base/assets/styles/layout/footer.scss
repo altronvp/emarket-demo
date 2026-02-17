@@ -1,0 +1,23 @@
+.footer {
+    --footer-gap: 58px;
+
+    padding: var(--footer-gap) 0;
+    display: grid;
+    gap: var(--footer-gap);
+
+    @include media($from: md) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    @include media($from: xl) {
+        --footer-gap: 100px;
+    }
+}
+
+.footer__group {
+    display: grid;
+    gap: var(--footer-gap);
+
+    @include media($from: lg) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

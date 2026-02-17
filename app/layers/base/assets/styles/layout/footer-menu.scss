@@ -1,0 +1,29 @@
+.nav {
+    --nav-gap: 13px;
+    display: grid;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.nav__title {
+    color: var(--color-dark);
+    font-weight: 400;
+    margin: 0 0 calc(var(--nav-gap) / 2) 0;
+}
+
+.nav__list {
+    display: grid;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav__item {
+}
+
+.nav__link {
+    text-decoration: none;
+    color: var(--color-white);
+    display: block;
+    padding: calc(var(--nav-gap) / 2) 0;
+}

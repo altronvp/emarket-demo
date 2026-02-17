@@ -1,0 +1,14 @@
+# Build directories
+.next
+out
+build
+
+# Dependencies
+node_modules
+
+# Ignore all dotfiles
+.*
+
+# But not these files
+!.eslintrc.json
+!.prettierrc

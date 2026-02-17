@@ -1,0 +1,115 @@
+.card {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+    text-decoration: none;
+    color: var(--color-black);
+
+    &:focus {
+        outline: none;
+    }
+    &:hover {
+        text-decoration: none;
+    }
+}
+
+.card__image-wrapper {
+    position: relative;
+}
+
+.card__image {
+    height: 94px;
+    width: 100%;
+    object-fit: contain;
+    display: block;
+
+    @include media($from: md) {
+        height: 150px;
+    }
+    @include media($from: xl) {
+        height: 180px;
+    }
+}
+
+.card__favorite-btn {
+    border: none;
+    background-color: transparent;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.card__favorite-icon {
+    fill: var(--color-black);
+    height: 16px;
+    width: 16px;
+    display: block;
+}
+
+.card__info {
+    line-height: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
+}
+
+.card__pricing {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+
+    @include media($from: lg) {
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+    }
+}
+
+.card__price {
+    font-weight: 500;
+    font-size: 24px;
+    margin: 0;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.card__price-split {
+    padding: 2px 5px;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.12));
+    background-color: var(--color-black);
+    display: inline-block;
+    color: var(--color-white);
+    font-weight: 500;
+    letter-spacing: -5%;
+    font-size: 14px;
+    margin: 0;
+    flex: none;
+    white-space: nowrap;
+}
+
+.card__title {
+    font-size: 12px;
+    margin: 0;
+    font-weight: 400;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    min-width: 0;
+    width: 100%;
+
+    @include media($from: lg) {
+        font-size: 14px;
+    }
+    @include media($from: xl) {
+        font-size: 16px;
+    }
+}

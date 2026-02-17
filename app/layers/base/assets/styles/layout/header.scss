@@ -1,0 +1,56 @@
+.header {
+    --header-logo-size: 28px;
+
+    position: relative;
+    min-height: var(--header-logo-size);
+    padding: 10px 0;
+
+    @include media($from: lg) {
+        padding: 20px 0;
+    }
+}
+
+.header__logo {
+    display: block;
+    background-color: var(--color-red);
+    width: var(--header-logo-size);
+    height: var(--header-logo-size);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.header__nav {
+    display: flex;
+    justify-content: flex-end;
+
+    @include media($from: lg) {
+        justify-content: center;
+    }
+}
+
+.header__menu {
+    display: none;
+
+    @include media($from: lg) {
+        display: block;
+    }
+}
+
+.header__burger {
+    background-color: var(--color-gray);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    outline: none;
+    border: none;
+    padding: 10px;
+    box-sizing: border-box;
+
+    @include media($from: lg) {
+        display: none;
+    }
+}

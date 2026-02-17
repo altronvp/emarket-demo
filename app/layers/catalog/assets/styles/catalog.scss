@@ -1,0 +1,70 @@
+.catalog {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    padding-bottom: 20px;
+
+    @include media($from: lg) {
+        gap: 80px;
+        padding: 40px 0;
+    }
+
+    @include media($from: xl) {
+        gap: 110px;
+        padding: 80px 0;
+    }
+}
+
+.catalog__title {
+    font-size: 24px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin: 0;
+
+    @include media($from: xl) {
+        font-size: 42px;
+    }
+}
+
+.catalog__grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    flex: none;
+
+    @include media($from: lg) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    @include media($from: xl) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.catalog__footer {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.catalog__spinner {
+    font-size: 14px;
+}
+
+.catalog__error {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.catalog__error-message {
+    color: var(--color-red);
+    font-size: 14px;
+    margin: 0;
+}
